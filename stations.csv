@@ -1,0 +1,31 @@
+station_id,region,lat,lon,elevation_m,slope_deg,land_cover,base_level_m,flood_stage_m
+ST001,Upper Catchment,1.1025,32.5712,2118.0,15.9,grassland,1.45,3.15
+ST002,Upper Catchment,0.9429,32.6646,2133.0,18.5,forest,1.55,3.25
+ST003,Upper Catchment,0.832,32.5272,2082.0,15.9,grassland,1.0,2.7
+ST004,Upper Catchment,0.938,33.0741,2088.0,17.7,forest,1.46,3.16
+ST005,Upper Catchment,0.8329,31.4994,2180.0,17.9,forest,1.94,3.64
+ST006,Upper Catchment,0.7428,31.9687,2080.0,16.9,forest,1.86,3.56
+ST007,Highlands,1.5835,32.0676,1780.0,14.5,grassland,1.34,3.04
+ST008,Highlands,1.3626,32.271,1684.0,12.9,cropland,1.05,2.75
+ST009,Highlands,1.2507,31.4415,1682.0,12.8,cropland,1.54,3.24
+ST010,Highlands,1.4932,31.936,1720.0,13.0,cropland,1.49,3.19
+ST011,Highlands,1.4369,32.0181,1679.0,13.5,grassland,1.46,3.16
+ST012,Highlands,1.3903,32.5726,1665.0,16.7,cropland,1.71,3.41
+ST013,Mid Basin,2.0185,31.6194,1253.0,5.5,cropland,1.4,3.1
+ST014,Mid Basin,1.8426,32.1693,1311.0,6.1,grassland,0.88,2.58
+ST015,Mid Basin,2.1017,32.6984,1316.0,5.9,wetland,1.43,3.13
+ST016,Mid Basin,2.1413,31.9609,1323.0,5.8,grassland,0.96,2.66
+ST017,Mid Basin,1.7632,32.767,1282.0,8.1,cropland,1.58,3.28
+ST018,Mid Basin,1.8624,32.2297,1340.0,10.5,wetland,1.99,3.69
+ST019,Wetlands,2.3549,32.0469,1123.0,3.1,grassland,1.79,3.49
+ST020,Wetlands,2.4863,32.2183,1157.0,2.9,cropland,1.24,2.94
+ST021,Wetlands,2.5061,32.1683,1120.0,5.7,cropland,1.94,3.64
+ST022,Wetlands,2.5592,32.3824,1210.0,1.0,wetland,1.15,2.85
+ST023,Wetlands,2.3978,31.6982,1146.0,4.3,wetland,1.15,2.85
+ST024,Wetlands,2.3135,32.205,1123.0,1.6,grassland,1.44,3.14
+ST025,Lower Floodplain,3.0073,31.9477,999.0,2.4,urban,1.04,2.74
+ST026,Lower Floodplain,3.0481,32.5241,1094.0,1.0,urban,1.92,3.62
+ST027,Lower Floodplain,3.0146,32.4317,1070.0,1.5,wetland,1.26,2.96
+ST028,Lower Floodplain,2.9171,32.2724,977.0,1.0,wetland,1.19,2.89
+ST029,Lower Floodplain,3.0249,32.1774,1046.0,1.0,wetland,1.04,2.74
+ST030,Lower Floodplain,3.1647,31.925,978.0,1.0,wetland,0.82,2.52

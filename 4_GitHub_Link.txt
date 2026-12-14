@@ -1,0 +1,3 @@
+GitHub repository: (none - project not published to GitHub)
+All source code is included in the folder 3_Source_Code of this submission.
+If you create a repository, replace this line with its URL, e.g. https://github.com/<username>/<repository>
